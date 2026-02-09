@@ -9,11 +9,11 @@ getItems() {
   return this.#items;
 }
 addItem(newItem) {
-  this.#items.pish(newItem)
+  this.#items.push(newItem)
 }
 
 removeItem(itemToRemove) {
-  this.#items =this.items.filter(item => item !== itemToRemove);
+  this.#items =this.#items.filter(item => item !== itemToRemove);
 }
 }
 
